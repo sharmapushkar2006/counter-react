@@ -1,8 +1,22 @@
 import { useState } from 'react'
-function App() {
 
+
+function App() {
+  let [counter,setcount]=useState(15);
+
+  const addValue=()=>{
+    setcount(counter+1);
+  }
+  const removeValue=()=>{
+    setcount(counter-1);
+  }
   return (
-    <h1>Hello</h1>
+    <>
+     <h3>Counter React</h3>
+     <h1>Count : {counter}</h1>
+     <button onClick={addValue}>Increment</button>
+     <button onClick={removeValue}>Decrement</button>
+    </>
   );
 }
 
