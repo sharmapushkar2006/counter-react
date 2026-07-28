@@ -8,7 +8,10 @@ function App() {
     setcount(counter+1);
   }
   const removeValue=()=>{
-    setcount(counter-1);
+    if(!counter<1){
+      setcount(counter-1);
+    }
+    
   }
   return (
     <>
